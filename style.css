@@ -203,6 +203,7 @@ article:target { outline: 2px solid var(--accent); outline-offset: 3px; }
 }
 .platform h3 { margin-block: .32rem .65rem; font-size: clamp(2rem, 4vw, 3.45rem); line-height: 1; }
 .platform p:not(.eyebrow) { color: var(--muted); max-width: 32rem; }
+.platform + .case-card { margin-top: .95rem; }
 .platform-details > div { display: grid; grid-template-columns: 5.3rem 1fr; gap: .5rem; padding: .55rem 0; border-top: 1px solid #38515f; }
 .platform-details > div:last-child { border-bottom: 1px solid #38515f; }
 .platform-details dt { color: var(--accent); font: 500 .75rem/1.7 var(--mono); }
