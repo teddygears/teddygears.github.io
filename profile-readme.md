@@ -1,29 +1,15 @@
-# 👋 Hi, I'm Tedd
+# Hi, I’m Tedd
 
-**Automation Specialist** — I build systems that run themselves.
+I build and operate AI assistants, CRM integrations, and production automation systems. At Nao Now, I own the workflows behind customer support, sales, marketing, and the student lifecycle.
 
-I design, build, and operate production-grade automation pipelines using n8n,
-PostgreSQL, and custom tooling. I specialize in multi-channel messaging,
-event-driven architectures, and LLM-optimized developer tooling.
+### Selected work
 
----
+- **Violet** answers families’ questions, looks up lesson details, and hands off cases to support staff.
+- **Sales automation** routes inquiries, assigns leads, and flags missed follow-ups.
+- **CRM AI assistant** finds audiences, prepares campaign drafts for human approval, and helps staff review results.
+- **Messaging CRM** brings campaign approvals, send history, and delivery monitoring into one place for KakaoTalk, SMS, and email.
+- **Context Graph CLI** gives AI coding agents focused workflow context and traces data across integrations.
 
-### 🔧 What I Work With
+I work primarily with n8n, PostgreSQL, Python, Next.js, and APIs.
 
-```
-Automation   → n8n, event-driven workflows, API integrations
-Messaging    → SMS, email, chat APIs
-Data         → PostgreSQL, SQLite, REST APIs
-Tooling      → Python, Node.js, CLI design, git
-```
-
-### 📌 Featured
-
-- **Customer Lifecycle Engine** — Multi-phase journey automation with durable logging and health monitoring
-- **Context Graph CLI** — Python tool that indexes workflows into a searchable graph, reducing LLM token usage by 60–80%
-- **Event-Driven Messaging Cutover** — Phased migration from legacy to event-driven architecture
-- **Automation Health Monitor** — Production observability with automated gap detection
-
-### 📫
-
-[Email](mailto:tedd.pepito89@gmail.com) · [LinkedIn](https://linkedin.com/in/tedd-pepito/) · [Portfolio](https://teddygears.github.io)
+[Portfolio](https://teddygears.github.io) · [LinkedIn](https://www.linkedin.com/in/tedd-pepito/) · [Email](mailto:tedd.pepito89@gmail.com)

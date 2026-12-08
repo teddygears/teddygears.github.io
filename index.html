@@ -1,452 +1,201 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tedd · Automation Specialist</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tedd Pepito builds and operates AI agents, CRM integrations, and production automation systems.">
+  <meta name="theme-color" content="#080c12">
+  <title>Tedd Pepito · AI &amp; Automation Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- Navigation -->
-  <nav>
-    <div class="nav-inner">
-      <span class="logo">~/tedd</span>
-      <div class="nav-links">
-        <a href="#work">Work</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top"><span class="wordmark-icon" aria-hidden="true">TP</span>Tedd Pepito</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#projects">Work</a>
         <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#stack">Stack</a>
-        <a href="#contact">Contact</a>
-      </div>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <!-- Hero -->
-  <section id="hero">
-    <div class="container">
-      <div class="hero-grid">
-        <div class="hero-text">
-          <p class="label">Automation Specialist</p>
-          <h1>I build systems<br>that <span class="highlight">run themselves</span>.</h1>
-          <p class="subtitle">
-            Design, build, and operate production-grade automation pipelines —
-            from customer messaging to AI-driven workflows, all backed by
-            observability and tooling that keeps LLM token costs under control.
-          </p>
-          <div class="hero-cta">
-            <a href="#work" class="btn primary">See the work</a>
-            <a href="#contact" class="btn secondary">Get in touch</a>
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>AI &amp; Automation Engineer</p>
+          <h1 id="hero-title">AI systems <span>built to run.</span></h1>
+          <p class="hero-description">I build and run the automations behind customer support, sales, and marketing, from AI assistants to the CRM and workflows they rely on.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#experience">My experience <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="hero-code">
-          <div class="code-block">
-            <div class="code-header">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-              <span class="code-title">~/status</span>
+        <figure class="feature" aria-labelledby="violet-preview-title">
+          <div class="feature-header">
+            <span class="feature-mark" aria-hidden="true">V</span>
+            <div>
+              <p class="feature-title" id="violet-preview-title">Violet</p>
+              <p class="feature-description">Customer support AI</p>
             </div>
-            <pre><code><span class="cmt"># Automation Ops</span>
-<span class="kw">WORKFLOWS</span>      <span class="val">30+</span>
-<span class="kw">CHANNELS</span>       <span class="val">sms · email · chat</span>
-<span class="kw">STACK</span>          <span class="val">n8n · postgres · python</span>
-<span class="kw">UPTIME</span>         <span class="val">●  all systems nominal</span></code></pre>
+            <span class="feature-label">Example conversation</span>
           </div>
-        </div>
+
+          <ol class="support-thread" aria-label="Example chat messages">
+            <li class="support-message parent-message">
+              <p class="message-author">Parent</p>
+              <p>My child is in the lesson room, but their mentor hasn’t joined.</p>
+            </li>
+            <li class="support-message violet-message">
+              <p class="message-author">Violet</p>
+              <p>I found the lesson and checked the room. I’ll pass this to our support team so they can look into it.</p>
+            </li>
+          </ol>
+
+          <figcaption class="feature-caption">
+            <p class="handoff">Flagged for the support team</p>
+            <a class="feature-link" href="#violet" aria-label="Read the Violet customer support AI case study">View project <span aria-hidden="true">↗</span></a>
+          </figcaption>
+        </figure>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Stats -->
-  <section id="stats">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat">
-          <span class="stat-num">30+</span>
-          <span class="stat-label">Production Workflows</span>
+    <section class="work-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="projects-title">Selected work</h2>
+          <p>AI and automation projects for customer support, sales, and marketing at Nao Now.</p>
         </div>
-        <div class="stat">
-          <span class="stat-num">20+</span>
-          <span class="stat-label">Active in Production</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">7</span>
-          <span class="stat-label">Message Channels</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">99%</span>
-          <span class="stat-label">Delivery Reliability</span>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Work -->
-  <section id="work">
-    <div class="container">
-      <p class="section-label">What I Do</p>
-      <h2>Full-spectrum automation<br>engineering.</h2>
-      <div class="phases">
-        <div class="phase">
-          <div class="phase-num">01</div>
-          <h3>Workflow Architecture</h3>
-          <p>Design and build event-driven automation pipelines with fault tolerance, idempotency, and durable logging.</p>
-          <div class="phase-tags">
-            <span>n8n</span>
-            <span>Event-Driven</span>
-            <span>Postgres</span>
-          </div>
+        <div class="case-grid">
+          <article class="case-card case-support" id="violet">
+            <p class="eyebrow">Customer support</p>
+            <h3>Violet</h3>
+            <p>An AI assistant that answers families’ questions, checks lesson details, and hands off cases that need a person.</p>
+            <details>
+              <summary>How it works</summary>
+              <p>Violet uses lesson context to answer routine questions in Channel.io. It flags cases for the support team in Slack when staff need to step in.</p>
+            </details>
+          </article>
+          <article class="case-card case-sales" id="sales-ai">
+            <p class="eyebrow">Sales operations</p>
+            <h3>Lead routing &amp; follow-up</h3>
+            <p>AI-assisted sales workflows that route incoming inquiries, assign leads to reps, and surface missed follow-ups.</p>
+            <details>
+              <summary>How it works</summary>
+              <p>Sales inquiries and missed calls reach the team in Slack. The workflow alerts the assigned rep when a lead still needs a response and escalates overdue cases.</p>
+            </details>
+          </article>
+          <article class="case-card case-crm" id="crm-ai">
+            <p class="eyebrow">Marketing operations</p>
+            <h3>CRM AI assistant</h3>
+            <p>Finds audiences, prepares campaign drafts for approval, and helps staff review results.</p>
+            <details>
+              <summary>How it works</summary>
+              <p>The assistant uses CRM data to count eligible recipients and check past results. Staff review message drafts and approve campaigns in the CRM.</p>
+            </details>
+          </article>
         </div>
-        <div class="phase">
-          <div class="phase-num">02</div>
-          <h3>Multi-Channel Messaging</h3>
-          <p>Unified send engines handling SMS, email, and chat app messaging with provider normalization and audit trails.</p>
-          <div class="phase-tags">
-            <span>SMS</span>
-            <span>Email</span>
-            <span>Chat APIs</span>
-          </div>
-        </div>
-        <div class="phase">
-          <div class="phase-num">03</div>
-          <h3>AI Pipeline Integration</h3>
-          <p>Connect AI diagnosis and feedback pipelines to customer delivery flows with proper error handling and monitoring.</p>
-          <div class="phase-tags">
-            <span>AI/LLM</span>
-            <span>API Integration</span>
-            <span>Slack</span>
-          </div>
-        </div>
-        <div class="phase">
-          <div class="phase-num">04</div>
-          <h3>Observability &amp; Health</h3>
-          <p>Automated health monitors that cross-reference logs, flag delivery gaps, and post actionable alerts.</p>
-          <div class="phase-tags">
-            <span>Monitoring</span>
-            <span>Durable Logging</span>
-            <span>Alerting</span>
-          </div>
-        </div>
-        <div class="phase">
-          <div class="phase-num">05</div>
-          <h3>LLM Tooling</h3>
-          <p>Build graph-based context systems that index workflows and docs, enabling compact debug packets and reducing token usage by 60–80%.</p>
-          <div class="phase-tags">
-            <span>Python</span>
-            <span>SQLite FTS5</span>
-            <span>Token Optimization</span>
-          </div>
-        </div>
-        <div class="phase">
-          <div class="phase-num">06</div>
-          <h3>Migration &amp; Cutover</h3>
-          <p>Phased migration from legacy flows to event-driven architectures with rollback paths and incremental validation.</p>
-          <div class="phase-tags">
-            <span>Refactoring</span>
-            <span>Event Architecture</span>
-            <span>Validation</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Experience -->
-  <section id="experience">
-    <div class="container">
-      <p class="section-label">Experience</p>
-      <h2>Where I've built<br>these systems.</h2>
-
-      <div class="exp-card">
-        <div class="exp-header">
+        <article class="platform">
           <div>
-            <h3>Automation Specialist</h3>
-            <p class="exp-company">Homesourced · Full-time</p>
+            <p class="eyebrow">Internal platform</p>
+            <h3>Messaging CRM</h3>
+            <p>I built the internal CRM that brings campaign approvals, send history, and delivery monitoring into one place for staff.</p>
           </div>
-          <span class="exp-date">Present</span>
-        </div>
-        <p class="exp-desc">
-          Built and maintain the core internal automation infrastructure for a growing
-          call center operation. Responsible for ticketing, call routing, dashboards,
-          and integrations across the full tech stack.
-        </p>
+          <dl class="platform-details">
+            <div><dt>Channels</dt><dd>KakaoTalk, SMS, email</dd></div>
+            <div><dt>Workflow</dt><dd>Draft, approve, send, review</dd></div>
+            <div><dt>Stack</dt><dd>Next.js, PostgreSQL, Supabase, n8n</dd></div>
+          </dl>
+        </article>
       </div>
+    </section>
 
-      <div class="exp-card">
-        <div class="exp-header">
+    <section class="container section-block" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title">Experience</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-entry">
           <div>
-            <h3>Automation Specialist</h3>
-            <p class="exp-company">NaoNow · Contract</p>
+            <h3>Nao Now</h3>
+            <p class="role-title">AI &amp; Automation Specialist (Freelance)</p>
+            <p class="role-date"><time datetime="2026-02">Feb 2026</time> – Present</p>
           </div>
-          <span class="exp-date">Present</span>
-        </div>
-        <p class="exp-desc">
-          Design and operate the full trial lifecycle automation pipeline — 30+ production
-          n8n workflows handling multi-channel customer messaging, AI diagnosis delivery,
-          and production health monitoring.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects">
-    <div class="container">
-      <p class="section-label">Key Projects</p>
-      <h2>Systems I've built and<br>run in production.</h2>
-
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-icon">⚙️</span>
+          <p>I own Nao Now’s automation systems across customer support, sales, marketing, and the student lifecycle. I design and deploy workflows, monitor them in production, and troubleshoot incidents.</p>
+        </article>
+        <article class="timeline-entry">
           <div>
-            <h3>Customer Lifecycle Engine</h3>
-            <p class="project-sub">End-to-end multi-phase automation pipeline</p>
+            <h3>HomeSourced, Inc.</h3>
+            <p class="role-title">Automation Specialist</p>
+            <p class="role-date"><time datetime="2021-06">Jun 2021</time> – Present</p>
           </div>
-          <span class="project-status live">Live · 20+ workflows</span>
+          <p>I build and maintain internal automations for IT ticketing, call routing, lead assignment, and operational reporting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section-block" id="work" aria-labelledby="more-work-title">
+      <div class="section-heading">
+        <h2 id="more-work-title">More work</h2>
+      </div>
+      <div class="project-list">
+        <details>
+          <summary>Student lifecycle automation</summary>
+          <p>n8n workflows for onboarding, trial and paid-class reminders, and lesson feedback. A shared messaging service handles delivery and logs outcomes across channels.</p>
+        </details>
+        <details>
+          <summary>Context Graph CLI</summary>
+          <p>A Python tool that indexes workflow definitions, schemas, and templates so AI coding agents can trace dependencies and retrieve the context they need for debugging.</p>
+        </details>
+        <details>
+          <summary>Messaging migration &amp; health monitoring</summary>
+          <p>Moved messaging workflows onto a shared, event-driven send engine. A scheduled monitor checks delivery logs against expected lifecycle events and alerts the team when messages are missing.</p>
+        </details>
+        <details>
+          <summary>IT ticketing, call routing &amp; reporting</summary>
+          <p>Built automated ticket triage in Zapier and Basecamp, round-robin lead routing with Pipedrive and Kixie, and operational dashboards with Google Apps Script.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="container section-block stack" id="stack" aria-labelledby="stack-title">
+      <div class="section-heading">
+        <h2 id="stack-title">Tools I use</h2>
+      </div>
+      <dl class="stack-grid">
+        <div><dt>Workflows</dt><dd>n8n, Zapier, REST APIs</dd></div>
+        <div><dt>AI integration</dt><dd>Claude, LLM APIs, MCP</dd></div>
+        <div><dt>Data &amp; software</dt><dd>PostgreSQL, Supabase, Python, Next.js</dd></div>
+        <div><dt>Messaging</dt><dd>Channel.io, KakaoTalk, Slack, Twilio</dd></div>
+      </dl>
+    </section>
+
+    <section class="container contact-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact">
+        <div>
+          <h2 id="contact-title">Let’s talk.</h2>
+          <p>Open to conversations about AI integration and workflow automation.</p>
         </div>
-        <p class="project-desc">
-          A complete multi-phase customer journey automation system spanning onboarding
-          through retention. Routes multi-channel messages with dynamic template selection,
-          shared send engines, durable logging, and compact audit trails. Built with
-          idempotency guards, error recovery paths, and production health monitoring.
-        </p>
-        <div class="project-tech">
-          <span>n8n</span>
-          <span>PostgreSQL</span>
-          <span>REST APIs</span>
-          <span>Event-Driven</span>
+        <div class="contact-links">
+          <a class="button button-light" href="mailto:tedd.pepito89@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/teddygears">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/tedd-pepito/">LinkedIn <span aria-hidden="true">↗</span></a>
         </div>
       </div>
+    </section>
+  </main>
 
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-icon">🔍</span>
-          <div>
-            <h3>Context Graph CLI</h3>
-            <p class="project-sub">LLM-optimized project intelligence tool</p>
-          </div>
-          <span class="project-status tool">Local Tool</span>
-        </div>
-        <p class="project-desc">
-          A CLI tool that indexes automation workflows, database schemas, message templates,
-          and documentation into a searchable graph database. Generates compact, task-specific
-          debug packets that reduce LLM token usage by 60–80% compared to raw JSON dumps.
-          Features cross-workflow field tracing, built-in validation rules, and structured
-          diffing.
-        </p>
-        <div class="project-tech">
-          <span>Python</span>
-          <span>SQLite FTS5</span>
-          <span>CLI Design</span>
-          <span>Token Optimization</span>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-icon">📬</span>
-          <div>
-            <h3>Event-Driven Messaging Cutover</h3>
-            <p class="project-sub">Phased migration from legacy to event architecture</p>
-          </div>
-          <span class="project-status cutover">Cutover</span>
-        </div>
-        <p class="project-desc">
-          A phased cutover from legacy point-to-point messaging to a unified,
-          event-driven architecture. An event router processes system events and routes
-          them through a shared communication engine with provider-normalized logging,
-          idempotency via HMAC, and template validation.
-        </p>
-        <div class="project-tech">
-          <span>Event-Driven</span>
-          <span>HMAC</span>
-          <span>Durable Logging</span>
-          <span>Migration</span>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-icon">❤️</span>
-          <div>
-            <h3>Automation Health Monitor</h3>
-            <p class="project-sub">Production observability and gap detection</p>
-          </div>
-          <span class="project-status live">Live</span>
-        </div>
-        <p class="project-desc">
-          A scheduled health monitoring system that cross-references delivery logs with expected
-          lifecycle milestones, automatically flags gaps, and posts detailed Slack reports.
-          Covers multiple pipeline routes with actionable gap analysis.
-        </p>
-        <div class="project-tech">
-          <span>n8n</span>
-          <span>PostgreSQL</span>
-          <span>Slack API</span>
-          <span>Observability</span>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-icon">📊</span>
-          <div>
-            <h3>Multi-Stage Campaign Engine</h3>
-            <p class="project-sub">Time-based campaign with dynamic messaging</p>
-          </div>
-          <span class="project-status live">Live</span>
-        </div>
-        <p class="project-desc">
-          A multi-stage campaign automation engine with personalized messaging,
-          durable send logging, per-recipient audit trails, and a manual override
-          tool. Manages multiple campaign stages with stage-specific message templates.
-        </p>
-        <div class="project-tech">
-          <span>Campaign Automation</span>
-          <span>Template Engine</span>
-          <span>Postgres</span>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-icon">🎫</span>
-          <div>
-            <h3>IT Ticketing System</h3>
-            <p class="project-sub">Google Forms → Zapier triage → Basecamp</p>
-          </div>
-          <span class="project-status live">Live · Homesourced</span>
-        </div>
-        <p class="project-desc">
-          Built an end-to-end IT ticketing system from scratch. Employees submit tickets via
-          Google Forms, Zapier triages by urgency and category, then posts to the appropriate
-          Basecamp project with priority labels. Eliminated manual ticket routing across departments.
-        </p>
-        <div class="project-tech">
-          <span>Google Forms</span>
-          <span>Zapier</span>
-          <span>Basecamp API</span>
-          <span>Automation</span>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-icon">📞</span>
-          <div>
-            <h3>Call Center System</h3>
-            <p class="project-sub">Lead routing with triage and round-robin</p>
-          </div>
-          <span class="project-status live">Live · Homesourced</span>
-        </div>
-        <p class="project-desc">
-          Built a full call center automation system on Pipedrive and Kixie. Leads flow from
-          Google Sheets via webhooks into a triage pipeline, then get round-robin assigned to
-          agents through Pipedrive workflows. Includes automated call logging, disposition tracking,
-          and performance metrics.
-        </p>
-        <div class="project-tech">
-          <span>Pipedrive</span>
-          <span>Kixie</span>
-          <span>Google Sheets</span>
-          <span>Webhooks</span>
-          <span>Round Robin</span>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-header">
-          <span class="project-icon">📈</span>
-          <div>
-            <h3>Operational Dashboards</h3>
-            <p class="project-sub">IT ticket &amp; account management reporting</p>
-          </div>
-          <span class="project-status live">Live · Homesourced</span>
-        </div>
-        <p class="project-desc">
-          Built real-time dashboards using Google Apps Script for IT ticket tracking and
-          account management. Automatically pulls data from ticketing systems and CRM,
-          generates status reports, and sends scheduled digests to stakeholders.
-        </p>
-        <div class="project-tech">
-          <span>Google Apps Script</span>
-          <span>Google Sheets</span>
-          <span>Automation</span>
-          <span>Reporting</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Stack -->
-  <section id="stack">
-    <div class="container">
-      <p class="section-label">Tech Stack</p>
-      <h2>Tools I work with<br>every day.</h2>
-      <div class="stack-grid">
-        <div class="stack-cat">
-          <h3>Automation</h3>
-          <ul>
-            <li>n8n (self-hosted)</li>
-            <li>Zapier (previous)</li>
-            <li>Custom API tooling</li>
-            <li>PostgreSQL</li>
-          </ul>
-        </div>
-        <div class="stack-cat">
-          <h3>Messaging &amp; CRM</h3>
-          <ul>
-            <li>Twilio · Kixie</li>
-            <li>Kakao Alimtalk · Aligo SMS</li>
-            <li>Gmail API · Slack API</li>
-            <li>Pipedrive · Basecamp</li>
-          </ul>
-        </div>
-        <div class="stack-cat">
-          <h3>Data &amp; Scripting</h3>
-          <ul>
-            <li>Python (CLI tools)</li>
-            <li>Node.js · Google Apps Script</li>
-            <li>SQLite / FTS5</li>
-            <li>Google Sheets · Forms</li>
-          </ul>
-        </div>
-        <div class="stack-cat">
-          <h3>AI-Assisted Dev</h3>
-          <ul>
-            <li>Codex (primary)</li>
-            <li>Hermes / Pi (backup)</li>
-            <li>Claude Cowork (previous)</li>
-            <li>Custom context graph tooling</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact">
-    <div class="container">
-      <p class="section-label">Get in Touch</p>
-      <h2>Let's automate<br>something together.</h2>
-      <p class="contact-sub">I'm available for automation consulting,<br>n8n architecture, and production workflow engineering.</p>
-      <div class="contact-links">
-        <a href="mailto:tedd.pepito89@gmail.com" class="btn primary">Email me</a>
-        <a href="https://github.com/teddygears" class="btn secondary">GitHub</a>
-        <a href="https://www.linkedin.com/in/tedd-pepito/" class="btn secondary">LinkedIn</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <p>~/tedd · Automation Specialist · 2026</p>
-    </div>
+  <footer class="container site-footer">
+    <p>Tedd Pepito</p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
-
 </body>
 </html>
